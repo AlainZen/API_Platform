@@ -1,0 +1,7 @@
+gesdinet_jwt_refresh_token:
+  ttl: 2592000                 # 30 jours
+  user_provider: app_user_provider
+  refresh_token_class: App\Entity\RefreshToken
+  firewall: main
+  token_parameter_name: refresh_token
+  single_use: true
